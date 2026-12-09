@@ -324,7 +324,7 @@ MCC_colour_plot("primates.MCC.tre", plotfile = "primates_MCC.pdf")
 </figure>
 <br>
 
-We can see .
+We can see that some lineages are estimated with much higher birth and death rates than others.
 
 > **Topic for discussion:** Do you think the pattern of birth and death rates shown in this picture is real? 
 > Are there any other factors in our dataset which could explain it?
